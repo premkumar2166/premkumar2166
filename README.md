@@ -22,8 +22,8 @@ I'm **Premkumar** (`premkumar2166`), a **Full-Stack Developer** and aspiring **A
 
 ### About Me
 
-- 🎓 **Education:** Bachelor of Computer Applications (BCA) | Full-Stack Developer
-- 💻 **Core Focus:** Full-stack web development, backend REST APIs, and modern AI engineering
+- 🎓 **Education:** Bachelor of Computer Applications (BCA)Full-Stack Developer
+- 💻 **Core Focus:** Full-stack web development and modern AI engineering
 - 🧠 **AI Interests:** Machine Learning, **Retrieval-Augmented Generation (RAG)**, **Large Language Models (LLMs)**, and **AI Agents**
 - 🛠️ **Experience:** Personal software and AI projects focused on solving practical, real-world problems
 
