@@ -4,12 +4,12 @@
 
 <p align="center">
   <a href="https://github.com/premkumar2166">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1000&color=F4D58D&center=true&vCenter=true&width=680&lines=Full-Stack+Developer;AI+Engineer;RAG+Application+Developer;AI+Agent+Enthusiast;Software+Developer" alt="Full-Stack Developer | AI Engineer | RAG Application Developer | AI Agent Enthusiast | Software Developer" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1000&color=F4D58D&center=true&vCenter=true&width=680&lines=Full-Stack+Developer;AI+Engineer" alt="Full-Stack Developer | AI Engineer" />
   </a>
 </p>
 
 <p align="center">
-  <sub><strong>Full-Stack Developer</strong> · <strong>AI Engineer</strong> · <strong>RAG Application Developer</strong> · <strong>AI Agent Enthusiast</strong> · <strong>Software Developer</strong></sub>
+  <sub><strong>Full-Stack Developer</strong> · <strong>AI Engineer</strong></sub>
 </p>
 
 ---
